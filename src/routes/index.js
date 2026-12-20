@@ -15,5 +15,17 @@ app.get("/", (c) => {
     </html>
   `);
 });
+app.get("/hoge", (c) => {
+  return c.html(html`
+    <!doctype html>
+    <html>
+      <body>
+        <div>
+          <h1>hoge</h1>
+        </div>
+      </body>
+    </html>
+  `);
+});
 
 module.exports = app;
