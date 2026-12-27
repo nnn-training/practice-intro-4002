@@ -65,7 +65,7 @@ app.onError((error, c) => {
   );
 });
 
-const port = 3000;
+const port = 4000;
 console.log(`Server running at http://localhost:${port}/`);
 serve({
   fetch: app.fetch,
